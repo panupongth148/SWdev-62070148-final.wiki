@@ -13,7 +13,7 @@
 * **frontend**
 ![frontend](https://cdn.discordapp.com/attachments/917966379859185734/973484877662019634/frontend.drawio.png)
 * **backend**
-[backend](https://cdn.discordapp.com/attachments/917966379859185734/973488808844730368/Backend.drawio.png)
+![backend](https://cdn.discordapp.com/attachments/917966379859185734/973488808844730368/Backend.drawio.png)
 * **database**
 
 ## acceptance test
