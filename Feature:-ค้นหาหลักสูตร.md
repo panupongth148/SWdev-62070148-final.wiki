@@ -16,10 +16,13 @@
 * **backend**
 
 ![backend](https://cdn.discordapp.com/attachments/917966379859185734/973488808844730368/Backend.drawio.png)
-    * **Api design**
-``` request 
-    endpoint : course/search/
-    body
+
+- **Api design**
+
+``` 
+request 
+endpoint : course/search/
+body
 {
 "faculty" : it,
 "roundApply": 3,
