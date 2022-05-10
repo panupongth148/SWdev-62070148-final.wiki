@@ -4,6 +4,11 @@
 ## Userflow
 ![ค้นหาหลักสูตร userflow](https://cdn.discordapp.com/attachments/917966379859185734/973479280866631710/userflow.drawio.png)
 
+* Login หน้าที่ user login เพื่อให้ user ใช้ระบุตัวตน
+* Homepage หน้าที่จะแสดงฟอร์มเพื่อใช้ filter การค้นหา และเริ่มต้นจะแสดงหลักสูตรที่ประกาสรับสมัครทั้งหมดก่อน
+* หลักสูตรที่ค้น หลักสุตรที่ค้นหา จะแสดงหลักสุตรที่ผู้ใช้ทำ filter ค้นหา
+* ใบประกาศ เมื่อ user กดจะนำไปสู่ประกาศใบสมัคร
+
 ## Project management tool
 [trello](https://trello.com/invite/b/WorjbwVK/72d1d43e9063d5b8258bacbdb2a591fd/feature-searchcourse)
 
