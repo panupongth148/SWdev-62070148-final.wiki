@@ -14,6 +14,8 @@
 * **backend**
 * **database**
 
+## acceptance test
+
 ## Project management tool
 [trello](https://trello.com/invite/b/WorjbwVK/72d1d43e9063d5b8258bacbdb2a591fd/feature-searchcourse)
 
