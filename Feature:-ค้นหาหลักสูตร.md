@@ -18,6 +18,8 @@
 ![backend](https://cdn.discordapp.com/attachments/917966379859185734/973488808844730368/Backend.drawio.png)
 * **database**
 
+![database](https://cdn.discordapp.com/attachments/917966379859185734/973489974508929034/database.drawio.png)
+
 ## acceptance test
 [acceptance test](https://docs.google.com/spreadsheets/d/1bGHc0ABv-Djy3Q9UDC28Z_PYzpFd-al00oKJdEFhy8o/edit?usp=sharing)
 
