@@ -9,6 +9,11 @@
 * หลักสูตรที่ค้น หลักสุตรที่ค้นหา จะแสดงหลักสุตรที่ผู้ใช้ทำ filter ค้นหา
 * ใบประกาศ เมื่อ user กดจะนำไปสู่ประกาศใบสมัคร
 
+## Teachnical
+* **frontend**
+* **backend**
+* **database**
+
 ## Project management tool
 [trello](https://trello.com/invite/b/WorjbwVK/72d1d43e9063d5b8258bacbdb2a591fd/feature-searchcourse)
 
