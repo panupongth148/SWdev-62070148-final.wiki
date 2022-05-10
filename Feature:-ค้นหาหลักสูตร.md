@@ -17,14 +17,15 @@
 
 ![backend](https://cdn.discordapp.com/attachments/917966379859185734/973488808844730368/Backend.drawio.png)
     - **Api design**
-         ``` 
-        request
-        post : /course/search/
-        body
-        {
-         
-        }        
-      ```
+``` request 
+    endpoint : course/search/
+    body
+{
+"faculty" : it,
+"roundApply": 3,
+"program": thai,
+"other": "วิทย์"
+}```
 * **database**
 
 ![database](https://cdn.discordapp.com/attachments/917966379859185734/973489974508929034/database.drawio.png)
