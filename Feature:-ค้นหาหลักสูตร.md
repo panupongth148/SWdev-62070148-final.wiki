@@ -27,6 +27,7 @@ body
 {
 "faculty" : it,
 "roundApply": 3,
+"project":"Direct-addmisson(school of engineer)",
 "program": thai,
 "other": "วิทย์"
 }
